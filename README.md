@@ -3,7 +3,7 @@
 A pink theme for Visual Studio Code, inspired by [Catppuccin](https://catppuccin.com). It comes in two versions:
 
 - **Pinkppuccin:** dark plum with pink accents
-- **Pinkppuccin Light:** the same colours on a pale pink background
+- **Pinkppuccin Light:** the same colours on a pale pink background (coming in the next version)
 
 ## Install
 
