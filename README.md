@@ -1,25 +1,41 @@
-# Pinkppuccin README
+# Pinkppuccin
 
-## Overview
+A pink theme for Visual Studio Code, inspired by [Catppuccin](https://catppuccin.com). It comes in two versions:
 
-Pinkppuccin is a Visual Studio Code theme inspired by Catppuccin, featuring subtle pink tints to enhance your coding experience.
+- **Pinkppuccin:** dark plum with pink accents
+- **Pinkppuccin Light:** the same colours on a pale pink background (coming in the next version)
 
-## Features
+## Install
 
-*   **Catppuccin-inspired aesthetics:** Enjoy a familiar, comfortable color palette.
-*   **Pink accents:** Delivers a unique visual touch with integrated pink hues.
-*   **Optimized for readability:** Designed to reduce eye strain and improve code comprehension.
+1. Search for "Pinkppuccin" in the Extensions view, or open it [in the Marketplace](https://marketplace.visualstudio.com/items?itemName=mamir.pinkppuccin), and click **Install**.
+2. Run **Preferences: Color Theme** from the Command Palette (`Cmd+Shift+P` on macOS, `Ctrl+Shift+P` on Windows and Linux).
+3. Choose **Pinkppuccin** or **Pinkppuccin Light**.
 
-## Usage
+## Follow the system's light and dark mode
 
-1.  **Installation:** Search for "Pinkppuccin" in the VS Code Extensions Marketplace or from [Here](https://marketplace.visualstudio.com/items?itemName=mamir.pinkppuccin) and click install.
-2.  **Activation:**
-    *   Open the Command Palette (`Cmd+Shift+P` on macOS, `Ctrl+Shift+P` on Windows/Linux).
-    *   Type "Preferences: Color Theme" and select it.
-    *   Choose "Pinkppuccin" from the dropdown list.
+Add this to your `settings.json`:
+
+```json
+"window.autoDetectColorScheme": true,
+"workbench.preferredDarkColorTheme": "Pinkppuccin",
+"workbench.preferredLightColorTheme": "Pinkppuccin Light"
+```
+
+## Easy to read
+
+Code, menus, tabs and terminal text have a contrast of at least 4.5:1 against their background, the level that the WCAG accessibility guidelines ask for. The tests check this for both versions.
 
 ## Contributing
 
-For issues, suggestions, or contributions, please refer to the GitHub repository (if applicable) linked from the marketplace page.
+Found something that is hard to read or has the wrong colour? [Open an issue](https://github.com/musaAmir/Pinkppuccin/issues).
 
-## Enjoy!
+The light theme is made from the dark one. Change `themes/Pinkppuccin-color-theme.json`, then run:
+
+```sh
+npm run build
+npm test
+```
+
+## Credit
+
+Based on the [Catppuccin](https://github.com/catppuccin/vscode) palette and theme, used under the MIT license. Pinkppuccin is not made by or connected to the Catppuccin project.

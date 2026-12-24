@@ -1,4 +1,9 @@
 .vscode/**
 .vscode-test/**
+.history/**
+**/.DS_Store
+.gitattributes
 .gitignore
+scripts/**
+tests/**
 vsc-extension-quickstart.md
